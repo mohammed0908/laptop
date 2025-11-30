@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Conference Registration Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      form {
+        width: 40%;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid black;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      label {
+        display: block;
+        margin-top: 15px;
+        font-weight: bold;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="number"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        box-sizing: border-box;
+      }
+
+      .inline-group {
+        margin-top: 5px;
+      }
+
+      .inline-group label {
+        display: inline-block;
+        margin-right: 20px;
+        font-weight: normal;
+      }
+
+      input[type="submit"],
+      input[type="reset"] {
+        padding: 10px 20px;
+        margin-top: 20px;
+        margin-right: 10px;
+        border: 1px solid black;
+        background: none;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <form action="#" method="post">
+      <h2>Conference Registration Form</h2>
+
+      <label for="fullname">Full Name *</label>
+      <input
+        type="text"
+        id="fullname"
+        name="fullname"
+        placeholder="Enter your full name"
+        required
+      />
+
+      <label for="email">Email Address *</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email address"
+        required
+      />
+
+      <label for="age">Age *</label>
+      <input
+        type="number"
+        id="age"
+        name="age"
+        value="18"
+        min="18"
+        max="99"
+        required
+      />
+
+      <label>Gender</label>
+      <div class="inline-group">
+        <label><input type="radio" name="gender" value="Male" /> Male</label>
+        <label
+          ><input type="radio" name="gender" value="Female" /> Female</label
+        >
+      </div>
+
+      <label for="country">Country of Residence</label>
+      <select id="country" name="country">
+        <option value="Malaysia" selected>Malaysia</option>
+        <option value="Singapore">Singapore</option>
+        <option value="Indonesia">Indonesia</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label>Areas of Interest</label>
+      <div class="inline-group">
+        <label
+          ><input
+            type="checkbox"
+            name="interest"
+            value="Software Development"
+          />
+          Software Development</label
+        >
+        <label
+          ><input type="checkbox" name="interest" value="Data Science" /> Data
+          Science</label
+        >
+        <label
+          ><input type="checkbox" name="interest" value="Cybersecurity" />
+          Cybersecurity</label
+        >
+        <label
+          ><input
+            type="checkbox"
+            name="interest"
+            value="Artificial Intelligence"
+          />
+          Artificial Intelligence</label
+        >
+      </div>
+
+      <label>Experience Level</label>
+      <div class="inline-group">
+        <label
+          ><input type="radio" name="experience" value="Beginner" />
+          Beginner</label
+        >
+        <label
+          ><input type="radio" name="experience" value="Intermediate" />
+          Intermediate</label
+        >
+        <label
+          ><input type="radio" name="experience" value="Advanced" />
+          Advanced</label
+        >
+      </div>
+
+      <label for="comments">Any comments or questions?</label>
+      <textarea
+        id="comments"
+        name="comments"
+        rows="4"
+        placeholder="Any comments or questions?"
+      ></textarea>
+
+      <input type="submit" value="Register" />
+      <input type="reset" value="Reset" />
+    </form>
+  </body>
+</html>
+
